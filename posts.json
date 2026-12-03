@@ -1,6 +1,14 @@
 {
   "posts": [
     {
+      "title": "\u201cHow long have you been a security researcher?\u201d",
+      "subtitle": "The strangest three weeks",
+      "date": "December 3",
+      "url": "https://presentofcoding.substack.com/p/how-long-have-you-been-a-security",
+      "image_url": "https://substack-post-media.s3.amazonaws.com/public/images/d4b9e732-0a9c-4769-a186-81185dce967a_1672x941.webp",
+      "category": "Article"
+    },
+    {
       "title": "If You Want to Influence Policy, Write A One-Pager",
       "subtitle": "",
       "date": "November 2",
@@ -39,16 +47,8 @@
       "url": "https://presentofcoding.substack.com/p/what-happened-to-the-federal-workforce",
       "image_url": "https://substack-post-media.s3.amazonaws.com/public/images/e13a2bb5-6c74-4d5d-8173-bf46a9978338_1536x1024.png",
       "category": "Government Tech"
-    },
-    {
-      "title": "Who Gets to Decide 'Qualified'?",
-      "subtitle": "veterans' preference and why engineers complain",
-      "date": "August 20",
-      "url": "https://presentofcoding.substack.com/p/who-gets-to-decide-qualified",
-      "image_url": "https://substack-post-media.s3.amazonaws.com/public/images/1bc0f972-1920-481b-929c-2ff924fd3064_1694x928.png",
-      "category": "Article"
     }
   ],
-  "last_updated": "2026-11-02T21:33:52.855313",
+  "last_updated": "2026-12-03T14:48:13.813791",
   "source": "https://presentofcoding.substack.com"
 }
