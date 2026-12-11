@@ -1,6 +1,14 @@
 {
   "posts": [
     {
+      "title": "No Front Door for New Grads",
+      "subtitle": "The administration says young people won\u2019t apply. To what?",
+      "date": "December 10",
+      "url": "https://presentofcoding.substack.com/p/no-front-door-for-new-grads",
+      "image_url": "https://substack-post-media.s3.amazonaws.com/public/images/c1e6bfef-d206-463a-9e85-65ed97dc47a2_1536x1024.png",
+      "category": "Article"
+    },
+    {
       "title": "\u201cHow long have you been a security researcher?\u201d",
       "subtitle": "The strangest three weeks",
       "date": "December 3",
@@ -39,16 +47,8 @@
       "url": "https://presentofcoding.substack.com/p/yes-doge-did-a-lot",
       "image_url": "https://substack-post-media.s3.amazonaws.com/public/images/ac017b4a-0d1c-4d3c-a50f-f83abc5aff4f_1086x1449.png",
       "category": "Article"
-    },
-    {
-      "title": "What Happened to the Federal Workforce?",
-      "subtitle": "And are there mice in your building or not?",
-      "date": "September 14",
-      "url": "https://presentofcoding.substack.com/p/what-happened-to-the-federal-workforce",
-      "image_url": "https://substack-post-media.s3.amazonaws.com/public/images/e13a2bb5-6c74-4d5d-8173-bf46a9978338_1536x1024.png",
-      "category": "Government Tech"
     }
   ],
-  "last_updated": "2026-12-03T14:48:13.813791",
+  "last_updated": "2026-12-11T05:35:06.797334",
   "source": "https://presentofcoding.substack.com"
 }
