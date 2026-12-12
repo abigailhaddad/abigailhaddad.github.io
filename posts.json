@@ -1,6 +1,14 @@
 {
   "posts": [
     {
+      "title": "Why the Government Doesn\u2019t \u2018Recruit\u2019 College Students",
+      "subtitle": "Competitive hiring isn\u2019t built for hiring new grads",
+      "date": "December 11",
+      "url": "https://presentofcoding.substack.com/p/why-the-government-cant-recruit-like",
+      "image_url": "https://substack-post-media.s3.amazonaws.com/public/images/368d7bf9-12e7-4cfa-9881-c6e1491bb797_1536x1024.png",
+      "category": "Government Tech"
+    },
+    {
       "title": "No Front Door for New Grads",
       "subtitle": "The administration says young people won\u2019t apply. To what?",
       "date": "December 10",
@@ -39,16 +47,8 @@
       "url": "https://presentofcoding.substack.com/p/gsa-closed-the-comment-count-loophole",
       "image_url": "https://substack-post-media.s3.amazonaws.com/public/images/e99d5edd-2b9d-48d4-ac5d-89f30dca3395_1672x940.png",
       "category": "Article"
-    },
-    {
-      "title": "PILLAGE! Is Not a Management Strategy",
-      "subtitle": "DOGE, curiosity, and lost opportunities",
-      "date": "October 21",
-      "url": "https://presentofcoding.substack.com/p/yes-doge-did-a-lot",
-      "image_url": "https://substack-post-media.s3.amazonaws.com/public/images/ac017b4a-0d1c-4d3c-a50f-f83abc5aff4f_1086x1449.png",
-      "category": "Article"
     }
   ],
-  "last_updated": "2026-12-11T05:35:06.797334",
+  "last_updated": "2026-12-12T05:31:55.428973",
   "source": "https://presentofcoding.substack.com"
 }
