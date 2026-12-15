@@ -1,6 +1,14 @@
 {
   "posts": [
     {
+      "title": "Do Entry-Level Federal Jobs Get Applicants?",
+      "subtitle": "Yes.",
+      "date": "December 14",
+      "url": "https://presentofcoding.substack.com/p/do-entry-level-federal-jobs-get-applicants",
+      "image_url": "https://substack-post-media.s3.amazonaws.com/public/images/d6fc2564-f784-48b9-94ba-febb03e3a6bb_1536x1024.png",
+      "category": "Government Tech"
+    },
+    {
       "title": "Why the Government Doesn\u2019t \u2018Recruit\u2019 College Students",
       "subtitle": "Competitive hiring isn\u2019t built for hiring new grads",
       "date": "December 11",
@@ -39,16 +47,8 @@
       "url": "https://presentofcoding.substack.com/p/are-feds-still-leaving-more-in-2026",
       "image_url": "https://substack-post-media.s3.amazonaws.com/public/images/f60b05be-3414-4aa8-956d-7925a2a59d13_1436x752.png",
       "category": "Government Tech"
-    },
-    {
-      "title": "GSA Closed the Comment Count Loophole on Regulations.gov",
-      "subtitle": "",
-      "date": "October 26",
-      "url": "https://presentofcoding.substack.com/p/gsa-closed-the-comment-count-loophole",
-      "image_url": "https://substack-post-media.s3.amazonaws.com/public/images/e99d5edd-2b9d-48d4-ac5d-89f30dca3395_1672x940.png",
-      "category": "Article"
     }
   ],
-  "last_updated": "2026-12-12T05:31:55.428973",
+  "last_updated": "2026-12-15T09:49:25.100843",
   "source": "https://presentofcoding.substack.com"
 }
