@@ -1,6 +1,14 @@
 {
   "posts": [
     {
+      "title": "A Baidu intern scrubbed more than 300 NVIDIA chip mentions in two minutes",
+      "subtitle": "",
+      "date": "December 20",
+      "url": "https://presentofcoding.substack.com/p/a-baidu-intern-scrubbed-more-than",
+      "image_url": "https://substack-post-media.s3.amazonaws.com/public/images/08b8da14-d073-4295-9702-c937454a713b_1806x1160.png",
+      "category": "AI/ML"
+    },
+    {
       "title": "Do Entry-Level Federal Jobs Get Applicants?",
       "subtitle": "Yes.",
       "date": "December 14",
@@ -39,16 +47,8 @@
       "url": "https://presentofcoding.substack.com/p/if-you-want-to-influence-policy-write",
       "image_url": "https://substack-post-media.s3.amazonaws.com/public/images/6e1859a8-9b41-4925-a8d8-52bda907bddc_1672x940.png",
       "category": "Article"
-    },
-    {
-      "title": "The Federal Government Has Hired One Food Inspector This Year",
-      "subtitle": "And other things the 2026 totals don\u2019t show",
-      "date": "October 28",
-      "url": "https://presentofcoding.substack.com/p/are-feds-still-leaving-more-in-2026",
-      "image_url": "https://substack-post-media.s3.amazonaws.com/public/images/f60b05be-3414-4aa8-956d-7925a2a59d13_1436x752.png",
-      "category": "Government Tech"
     }
   ],
-  "last_updated": "2026-12-15T09:49:25.100843",
+  "last_updated": "2026-12-20T17:02:36.403429",
   "source": "https://presentofcoding.substack.com"
 }
